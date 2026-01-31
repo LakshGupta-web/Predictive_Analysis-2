@@ -39,9 +39,9 @@ This estimation is performed using the `scipy.optimize.curve_fit` library, which
 
 ## Results
 The script outputs three primary parameters required for submission:
-1. **$c$**: The normalization constant/peak height.
-2. **$\lambda$**: The precision parameter.
-3. **$\mu$**: The location parameter (mean of the transformed data).
+1. **$c$**: The normalization constant/peak height. = 0.032365
+2. **$\lambda$**: The precision parameter. = 0.003636
+3. **$\mu$**: The location parameter (mean of the transformed data). = 19.824133
 
 ## Academic Integrity
 **Note:** This solution was developed following specific assignment constraints regarding non-linear modeling and statistical estimation techniques.
